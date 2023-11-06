@@ -5,3 +5,4 @@
 - 2023-10-30: refactor contract for gas efficiency
 - 2023-10-30: add opensea metadata fields
 - 2023-11-06: optimize tokenURI loop
+- 2023-11-06: document deployment steps

@@ -4,3 +4,4 @@
 - 2023-10-29: configure hardhat network
 - 2023-10-30: refactor contract for gas efficiency
 - 2023-10-30: add opensea metadata fields
+- 2023-11-06: optimize tokenURI loop

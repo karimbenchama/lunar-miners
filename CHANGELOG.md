@@ -7,3 +7,4 @@
 - 2023-11-06: optimize tokenURI loop
 - 2023-11-06: document deployment steps
 - 2023-11-10: add security notes
+- 2023-11-11: add initial project scaffold

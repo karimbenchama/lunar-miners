@@ -9,3 +9,4 @@
 - 2023-11-10: add security notes
 - 2023-11-11: add initial project scaffold
 - 2023-11-17: configure hardhat network
+- 2023-11-17: add events for tracking

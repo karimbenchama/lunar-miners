@@ -10,3 +10,4 @@
 - 2023-11-11: add initial project scaffold
 - 2023-11-17: configure hardhat network
 - 2023-11-17: add events for tracking
+- 2023-11-22: add frontend skeleton

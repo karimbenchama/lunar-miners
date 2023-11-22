@@ -11,3 +11,4 @@
 - 2023-11-17: configure hardhat network
 - 2023-11-17: add events for tracking
 - 2023-11-22: add frontend skeleton
+- 2023-11-22: add frontend skeleton
